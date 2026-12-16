@@ -1,17 +1,17 @@
 Archive member included to satisfy reference by file (symbol)
 
 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_ashiftrt.o)
-                              /tmp/ccy2ZwzZ.ltrans0.ltrans.o (__ashiftrt_r4_10)
+                              /tmp/ccTefLzZ.ltrans0.ltrans.o (__ashiftrt_r4_10)
 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_ashiftlt.o)
-                              /tmp/ccy2ZwzZ.ltrans0.ltrans.o (__ashlsi3_r0)
+                              /tmp/ccTefLzZ.ltrans0.ltrans.o (__ashlsi3_r0)
 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_lshiftrt.o)
-                              /tmp/ccy2ZwzZ.ltrans0.ltrans.o (__lshrsi3_r0)
+                              /tmp/ccTefLzZ.ltrans0.ltrans.o (__lshrsi3_r0)
 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_sdivsi3.o)
-                              /tmp/ccy2ZwzZ.ltrans0.ltrans.o (__sdivsi3)
+                              /tmp/ccTefLzZ.ltrans0.ltrans.o (__sdivsi3)
 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_udivsi3.o)
-                              /tmp/ccy2ZwzZ.ltrans0.ltrans.o (__udivsi3)
+                              /tmp/ccTefLzZ.ltrans0.ltrans.o (__udivsi3)
 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_divdi3.o)
-                              /tmp/ccy2ZwzZ.ltrans0.ltrans.o (__divdi3)
+                              /tmp/ccTefLzZ.ltrans0.ltrans.o (__divdi3)
 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_udiv_qrnnd_16.o)
                               /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_divdi3.o) (__udiv_qrnnd_16)
 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_clz.o)
@@ -117,17 +117,17 @@ Discarded input sections
                 0x00000000        0x0 ../../jo_engine/link_warnings.o
  .gnu.warning.___truncdfsf2
                 0x00000000        0x0 ../../jo_engine/link_warnings.o
- .data          0x00000000        0x0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss           0x00000000        0x0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+ .data          0x00000000        0x0 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss           0x00000000        0x0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_transform_vertices_dsp.constprop.0
-                0x00000000      0x20c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x00000000      0x20c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_write_tint
-                0x00000000      0x1d8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x00000000      0x1d8 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_add_gouraud_tables.constprop.0
-                0x00000000       0x7c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x00000000       0x7c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.frame_used
-                0x00000000       0x20 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .comment       0x00000000       0x13 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x00000000       0x20 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .comment       0x00000000       0x13 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data          0x00000000        0x0 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_ashiftrt.o)
  .bss           0x00000000        0x0 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_ashiftrt.o)
  .data          0x00000000        0x0 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_ashiftlt.o)
@@ -163,9 +163,9 @@ JO_START        0x06004000       0xac
  JO_START       0x06004000       0xac ../../jo_engine/start.o
                 0x06004000                jo_start
 
-.text           0x060040c0    0x14ba0
+.text           0x060040c0    0x14ed8
  *(.text)
- .text          0x060040c0      0xfe0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+ .text          0x060040c0      0xfe0 /tmp/ccTefLzZ.ltrans0.ltrans.o
                 0x060040c0                __jo_3d_transform_loop
                 0x060042e4                __jo_3d_project_loop
                 0x060044bc                __jo_3d_polygon_loop
@@ -234,966 +234,995 @@ JO_START        0x06004000       0xac
                 0x060055f8                __udiv_qrnnd_16
  *(.text.*)
  .text.__jo_3d_translate
-                0x06005658       0x50 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06005658       0x50 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_multiply_current_matrix
-                0x060056a8       0xa8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060056a8       0xa8 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_vertex_view
-                0x06005750      0x178 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06005750      0x178 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_gouraud_color
-                0x060058c8      0x11c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060058c8      0x11c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_project_points
-                0x060059e4      0x2c4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060059e4      0x2c4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_tile_level
-                0x06005ca8       0x70 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06005ca8       0x70 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_grow_borders
-                0x06005d18      0x41c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06005d18      0x41c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_pull_in_corner.isra.0
-                0x06006134       0x80 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06006134       0x80 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_pull_in_part
-                0x060061b4      0x17c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060061b4      0x17c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_all_outside
-                0x06006330       0x64 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06006330       0x64 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_clip_to_screen
-                0x06006394      0x254 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06006394      0x254 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_quad_covers
-                0x060065e8      0x18c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060065e8      0x18c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_fine_part
-                0x06006774      0x414 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06006774      0x414 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_subdivision_row_colors
-                0x06006b88      0x194 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06006b88      0x194 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_memset.part.0.constprop.0
-                0x06006d1c       0xf0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06006d1c       0xf0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_create_plane
-                0x06006e0c       0x58 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06006e0c       0x58 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_matrix_rotate.part.0
-                0x06006e64      0x11c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06006e64      0x11c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_cd_init
-                0x06006f80      0x378 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06006f80      0x378 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__jo_fs_open
-                0x060072f8       0x64 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060072f8       0x64 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_cd_stop_read.part.0
-                0x0600735c       0xf8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600735c       0xf8 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_cd_start_read
-                0x06007454      0x28c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06007454      0x28c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_slave_main
-                0x060076e0      0x1e0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060076e0      0x1e0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_core_slave_bootstrap
-                0x060078c0       0x20 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060078c0       0x20 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_core_wait_for_slave_jobs
-                0x060078e0       0x48 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060078e0       0x48 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_input_copy_port
-                0x06007928       0x7c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06007928       0x7c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_get_inputs_vblank
-                0x060079a4       0x74 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060079a4       0x74 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__jo_dispatch_events
-                0x06007a18       0x30 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06007a18       0x30 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_slave_callbacks
-                0x06007a48       0x24 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06007a48       0x24 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_core_vblank_out_handler
-                0x06007a6c       0x44 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06007a6c       0x44 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_fixed_sqrt
-                0x06007ab0       0xc8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06007ab0       0xc8 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_normalize
-                0x06007b78      0x238 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06007b78      0x238 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_prepare_light
-                0x06007db0      0x41c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06007db0      0x41c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_light_intensity_generic
-                0x060081cc      0x110 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060081cc      0x110 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_malloc_list_remove
-                0x060082dc       0xe0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060082dc       0xe0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_malloc_free_block
-                0x060083bc      0x17c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060083bc      0x17c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_malloc_find_free_block
-                0x06008538      0x234 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06008538      0x234 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.unlikely.jo_vsnprintf_wide_arg.constprop.0
-                0x0600876c       0x2c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600876c       0x2c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_memcpy
-                0x06008798      0x288 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06008798      0x288 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_dma_purge_cache
-                0x06008a20       0x68 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06008a20       0x68 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__jo_format_unsigned.part.0
-                0x06008a88       0xb4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06008a88       0xb4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_dma_start.part.0
-                0x06008b3c       0xb8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06008b3c       0xb8 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_cd_get_sectors
-                0x06008bf4      0x25c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06008bf4      0x25c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_cd_read_sectors
-                0x06008e50      0x220 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06008e50      0x220 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__jo_fs_read_sectors
-                0x06009070       0xc4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06009070       0xc4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_fs_fill_read_buffer
-                0x06009134       0x80 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06009134       0x80 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_fs_lz_next_raw_byte
-                0x060091b4       0x5c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.unlikely.jo_dma_fill32.constprop.0
-                0x06009210       0x58 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_vdp2_shadow_set
-                0x06009268      0x1f8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_vdp2_shadow_set_bits
-                0x06009460       0xb0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_vdp2_commit
-                0x06009510       0x68 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_vdp2_update_pattern_register
-                0x06009578       0x54 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_vdp2_set_back_color
-                0x060095cc       0x3c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_vdp2_apply_text
-                0x06009608       0x94 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.__jo_vdp2_vblank
-                0x0600969c      0x274 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_vdp2_text_room
-                0x06009910       0x58 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_vdp2_update_map_registers.part.0.constprop.0
-                0x06009968       0x8c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_vdp1_all_equal
-                0x060099f4       0x4c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.unlikely.jo_vdp2_merge_next
-                0x06009a40       0x6e /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06009aae        0x2 
- .text.unlikely.jo_vdp2_free_in
-                0x06009ab0       0xc0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.unlikely.jo_vdp2_free
-                0x06009b70       0x5c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_smpc_clear_peripheral
-                0x06009bcc       0x4c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_smpc_parse_port
-                0x06009c18      0x478 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_smpc_read_status
-                0x0600a090       0x98 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_smpc_handler
-                0x0600a128      0x104 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_smpc_gun_set_port
-                0x0600a22c      0x190 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.__jo_smpc_command
-                0x0600a3bc       0x68 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060091b4       0x5c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_dma_copy
-                0x0600a424       0xa0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06009210       0x64 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_dma_fill32.constprop.0
+                0x06009274       0x5c /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_shadow_set
+                0x060092d0      0x1f8 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_shadow_set_bits
+                0x060094c8       0xb0 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_commit
+                0x06009578       0x68 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_update_pattern_register
+                0x060095e0       0x54 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_set_back_color
+                0x06009634       0x3c /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_apply_text
+                0x06009670       0x94 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.__jo_vdp2_vblank
+                0x06009704      0x274 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_text_room
+                0x06009978       0x58 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_update_map_registers.part.0.constprop.0
+                0x060099d0       0x8c /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp1_all_equal
+                0x06009a5c       0x4c /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_merge_next
+                0x06009aa8       0x90 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_free_in
+                0x06009b38       0xd0 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_free
+                0x06009c08       0x5c /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_smpc_clear_peripheral
+                0x06009c64       0x4c /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_smpc_parse_port
+                0x06009cb0      0x478 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_smpc_read_status
+                0x0600a128       0x98 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_smpc_handler
+                0x0600a1c0      0x104 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_smpc_gun_set_port
+                0x0600a2c4      0x190 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.__jo_smpc_command
+                0x0600a454       0x68 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_transform_vertices.constprop.0
-                0x0600a4c4       0xf0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600a4bc       0xf0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_transform_parts.constprop.0
-                0x0600a5b4      0x118 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600a5ac      0x118 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_core_vblank_in_handler
-                0x0600a6cc      0x6cc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600a6c4      0x6cc /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_vsnprintf
-                0x0600ad98      0x89c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600ad90      0x89c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.unlikely.jo_snprintf
-                0x0600b634       0x20 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600b62c       0x20 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_snprintf.constprop.0
-                0x0600b654       0x28 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600b64c       0x28 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_sprintf.constprop.0
-                0x0600b67c       0x30 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600b674       0x30 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_vdp1_send_frame
-                0x0600b6ac      0xbac /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600b6a4      0xbac /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__jo_core_synch
-                0x0600c258      0x8dc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600c250      0x8dc /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.unlikely.__jo_core_error.constprop.0
-                0x0600cb34      0x1d0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600cb2c      0x1d0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.unlikely.jo_core_check_held_error_now
-                0x0600cd04       0x84 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600ccfc       0x84 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.unlikely.__jo_core_errorf
-                0x0600cd88       0x9c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600cd80       0x9c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_push_matrix
-                0x0600ce24       0x98 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600ce1c       0x98 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_pop_matrix
-                0x0600cebc       0x44 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600ceb4       0x44 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_set_mesh_polygon_texture.constprop.0
-                0x0600cf00      0x13c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600cef8      0x13c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_fs_try_init
-                0x0600d03c      0x340 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600d034      0x340 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_add_memory_zone
-                0x0600d37c      0x13c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600d374      0x13c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_add_free_high_work_ram_zone
-                0x0600d4b8       0x24 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600d4b0       0x24 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_malloc_with_behaviour
-                0x0600d4dc      0x160 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600d4d4      0x160 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.unlikely.jo_clear_screen
-                0x0600d63c       0xec /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600d634       0xec /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__jo_vdp2_print.part.0.constprop.0
-                0x0600d728      0x140 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600d720      0x140 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.unlikely.__jo_vdp2_print.constprop.0
-                0x0600d868       0x1c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600d860       0x1c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.unlikely.jo_core_error_show_usage
-                0x0600d884      0x1c0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.jo_free  0x0600da44      0x108 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600d87c      0x1c0 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_free  0x0600da3c      0x108 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_backup_mount.constprop.0
-                0x0600db4c      0x1ac /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600db44      0x1ac /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_backup_find_file.constprop.0
-                0x0600dcf8      0x184 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600dcf0      0x184 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_backup_unmount.constprop.0.isra.0
-                0x0600de7c       0x8c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600de74       0x8c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_fs_close
-                0x0600df08       0x3c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600df00       0x3c /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.__jo_tga_any_loader.constprop.0
+                0x0600df3c      0xfc0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_getdate
-                0x0600df44      0x114 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600eefc      0x114 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.my_gamepad
-                0x0600e058      0x6ec /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600f010      0x6ec /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__internal_jo_sprite_add_prefix.constprop.0
-                0x0600e744      0x1c4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600f6fc      0x1c4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_sprite_add_tga.constprop.0.isra.0
-                0x0600e908     0x1054 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600f8c0       0xcc /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_list_add.isra.0
-                0x0600f95c       0x64 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600f98c       0x64 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_vdp2_update_cycle_patterns
-                0x0600f9c0      0x57c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600f9f0      0x57c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_vdp2_set_displayed_screens
-                0x0600ff3c       0x24 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0600ff6c       0x24 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_display_nbg1
+                0x0600ff90       0x30 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_set_bitmap.constprop.0
+                0x0600ffc0       0x84 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_set_zoom
+                0x06010044       0xf0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_init_nbg0_printf
-                0x0600ff60      0x1a4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.unlikely.__jo_vdp2_reserve_nbg1_bitmap
-                0x06010104      0x220 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06010134      0x1a4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.__jo_vdp2_reserve_nbg1_bitmap
+                0x060102d8      0x1e8 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_set_default_background_color
-                0x06010324       0x2c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060104c0       0x2c /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.jo_vdp2_nbg1_bitmap_ready
+                0x060104ec       0x94 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.unlikely.jo_core_error_background.constprop.0
-                0x06010350       0xf8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06010580       0x70 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__jo_3d_project_slow
-                0x06010448       0xc0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x06010448                __jo_3d_project_slow
+                0x060105f0       0xc0 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x060105f0                __jo_3d_project_slow
  .text.__jo_3d_mipmap_select
-                0x06010508       0x58 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x06010508                __jo_3d_mipmap_select
+                0x060106b0       0x58 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x060106b0                __jo_3d_mipmap_select
  .text.jo_3d_emit_polygon_call
-                0x06010560      0xd70 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06010708      0xd70 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_emit_clipped_polygon
-                0x060112d0      0xcc8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06011478      0xcc8 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_crop_part
-                0x06011f98      0x6d0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06012140      0x6d0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_emit_part
-                0x06012668      0x33c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06012810      0x33c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_emit_tile
-                0x060129a4     0x1f08 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06012b4c     0x1f08 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.jo_3d_emit_subdivided_polygon
-                0x060148ac      0xf24 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06014a54      0xf24 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__jo_3d_draw_polygon_slow
-                0x060157d0      0xf48 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x060157d0                __jo_3d_draw_polygon_slow
+                0x06015978      0xf48 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x06015978                __jo_3d_draw_polygon_slow
  .text.jo_3d_draw_polygons.constprop.0
-                0x06016718      0x2ec /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060168c0      0x2ec /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__jo_3d_draw_ranges.constprop.0.isra.0
-                0x06016a04       0xd4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .text.my_draw  0x06016ad8      0x7f0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06016bac       0xd4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .text.my_draw  0x06016c80      0x7f0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .text.__jo_3d_loop_polygon_slow
-                0x060172c8       0x30 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x060172c8                __jo_3d_loop_polygon_slow
+                0x06017470       0x30 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x06017470                __jo_3d_loop_polygon_slow
  .text.__jo_3d_light_command
-                0x060172f8      0x1c0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x060172f8                __jo_3d_light_command
+                0x060174a0      0x1c0 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x060174a0                __jo_3d_light_command
  .text.unlikely.__jo_core_exception_screen
-                0x060174b8      0x2d8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x060174b8                __jo_core_exception_screen
+                0x06017660      0x2d8 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x06017660                __jo_core_exception_screen
  .text.startup.main
-                0x06017790     0x14d0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x06017790                main
+                0x06017938     0x1660 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x06017938                main
  *(.strings)
-                0x06018c60                        __etext = .
+                0x06018f98                        __etext = .
 
-.rodata         0x06018c60     0x2715
+.rodata         0x06018fa0     0x2759
  *(.rodata)
- .rodata        0x06018c60      0x100 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_clz.o)
-                0x06018c60                __clz_tab
+ .rodata        0x06018fa0      0x100 /home/sonicallydreamcast/SaturnDev/joengine/Compiler/LINUX/bin/../lib/gcc/sh-elf/16.2.0/libgcc.a(_clz.o)
+                0x06018fa0                __clz_tab
  *(.rodata.*)
  .rodata.jo_vsnprintf.str1.4
-                0x06018d60      0x92d /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060190a0      0x959 /tmp/ccTefLzZ.ltrans0.ltrans.o
                                  0x2d (size before relaxing)
  .rodata.__jo_core_error.constprop.0.str1.4
-                0x0601968d       0x62 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x62 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_core_check_held_error_now.str1.4
-                0x0601968d        0x7 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9        0x7 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_3d_push_matrix.str1.4
-                0x0601968d       0x1d /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x1d /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_3d_pop_matrix.str1.4
-                0x0601968d       0x1c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x1c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_3d_set_mesh_polygon_texture.constprop.0.str1.4
-                0x0601968d       0x43 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x43 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_fs_try_init.str1.4
-                0x0601968d       0x20 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x20 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_add_memory_zone.str1.4
-                0x0601968d       0x15 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x15 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_malloc_with_behaviour.str1.4
-                0x0601968d       0x7c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x7c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_core_error_show_usage.str1.4
-                0x0601968d       0x3d /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x3d /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_free.str1.4
-                0x0601968d       0x8b /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x8b /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_backup_mount.constprop.0.str1.4
-                0x0601968d       0x3d /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x3d /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_backup_find_file.constprop.0.str1.4
-                0x0601968d        0xc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9        0xc /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_backup_unmount.constprop.0.isra.0.str1.4
-                0x0601968d       0x13 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x13 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.__jo_tga_any_loader.constprop.0.str1.4
+                0x060199f9       0x7b /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.my_gamepad.str1.4
-                0x0601968d       0xbd /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0xbd /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.__internal_jo_sprite_add_prefix.constprop.0.str1.4
-                0x0601968d       0x59 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x59 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_sprite_add_tga.constprop.0.isra.0.str1.4
-                0x0601968d       0xa4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x28 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_vdp2_update_cycle_patterns.str1.4
-                0x0601968d       0x52 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x52 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.__jo_vdp2_reserve_nbg1_bitmap.str1.4
-                0x0601968d       0x13 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.jo_core_error_background.constprop.0.str1.4
-                0x0601968d       0x62 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x13 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.jo_vdp2_nbg1_bitmap_ready.str1.4
+                0x060199f9       0x62 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_3d_emit_polygon_call.str1.4
-                0x0601968d       0x2b /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x2b /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.__jo_3d_draw_polygon_slow.str1.4
-                0x0601968d       0x3f /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x3f /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.jo_3d_draw_polygons.constprop.0.str1.4
-                0x0601968d       0x1f /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x1f /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.my_draw.str1.4
-                0x0601968d       0x50 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9       0x50 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.__jo_core_exception_screen.str1.4
-                0x0601968d      0x11b /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9      0x11b /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.main.str1.4
-                0x0601968d      0x10f /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601968d        0x1 
- .rodata.__jo_vdp2_printf_spread
-                0x0601968e       0x20 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x060196ae        0x2 
- .rodata.__jo_vdp2_printf_kana_font
-                0x060196b0      0x1f8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.__jo_vdp2_printf_font
-                0x060198a8      0x400 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.__FUNCTION__.0.lto_priv.2
-                0x06019ca8        0xf /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06019cb7        0x1 
- .rodata.counts.27
-                0x06019cb8        0x5 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06019cbd        0x3 
- .rodata.__FUNCTION__.25
-                0x06019cc0       0x21 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06019ce1        0x3 
- .rodata.regs.29
-                0x06019ce4       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.__FUNCTION__.0.lto_priv.1
-                0x06019cf8        0xc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.__FUNCTION__.10.lto_priv.2
-                0x06019d04       0x20 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.pairs.5
-                0x06019d24       0x64 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.__FUNCTION__.3.lto_priv.1
-                0x06019d88       0x16 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06019d9e        0x2 
- .rodata.__FUNCTION__.2.lto_priv.2
-                0x06019da0        0x8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.__FUNCTION__.6
-                0x06019da8       0x19 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06019dc1        0x3 
- .rodata.__FUNCTION__.7.lto_priv.2
-                0x06019dc4       0x13 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06019dd7        0x1 
- .rodata.__jo_bits
-                0x06019dd8       0x80 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.jo_sqrt_table
-                0x06019e58      0x182 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06019fda        0x2 
- .rodata.__FUNCTION__.14.lto_priv.2
-                0x06019fdc        0xf /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06019feb        0x1 
- .rodata.__FUNCTION__.13.lto_priv.1
-                0x06019fec        0xb /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06019ff7        0x1 
- .rodata.__FUNCTION__.13.lto_priv.2
-                0x06019ff8        0xd /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a005        0x3 
- .rodata.__FUNCTION__.46
-                0x0601a008       0x15 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a01d        0x3 
- .rodata.__FUNCTION__.2.lto_priv.1
-                0x0601a020       0x1a /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.str1.4
-                0x0601a03a       0xb5 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a03a        0x2 
- .rodata.names.7
-                0x0601a03c       0x1c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060199f9      0x13b /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x060199f9        0x3 
  .rodata.__FUNCTION__.14.lto_priv.3
-                0x0601a058       0x19 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a071        0x3 
+                0x060199fc       0x19 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x06019a15        0x3 
  .rodata.__FUNCTION__.17
-                0x0601a074       0x1a /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a08e        0x2 
+                0x06019a18       0x1a /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.__jo_vdp2_printf_spread
+                0x06019a32       0x20 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x06019a52        0x2 
+ .rodata.__jo_vdp2_printf_kana_font
+                0x06019a54      0x1f8 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.__jo_vdp2_printf_font
+                0x06019c4c      0x400 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.__FUNCTION__.0.lto_priv.2
+                0x0601a04c        0xf /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a05b        0x1 
+ .rodata.counts.27
+                0x0601a05c        0x5 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a061        0x3 
+ .rodata.__FUNCTION__.25
+                0x0601a064       0x21 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a085        0x3 
+ .rodata.regs.29
+                0x0601a088       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.__FUNCTION__.0.lto_priv.1
+                0x0601a09c        0xc /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.__FUNCTION__.10.lto_priv.2
+                0x0601a0a8       0x20 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.pairs.5
+                0x0601a0c8       0x64 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.__FUNCTION__.3.lto_priv.1
+                0x0601a12c       0x16 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a142        0x2 
+ .rodata.__FUNCTION__.2.lto_priv.2
+                0x0601a144        0x8 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.__FUNCTION__.6
+                0x0601a14c       0x19 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a165        0x3 
+ .rodata.__FUNCTION__.7.lto_priv.2
+                0x0601a168       0x13 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a17b        0x1 
+ .rodata.__jo_bits
+                0x0601a17c       0x80 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.jo_sqrt_table
+                0x0601a1fc      0x182 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a37e        0x2 
+ .rodata.__FUNCTION__.14.lto_priv.2
+                0x0601a380        0xf /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a38f        0x1 
+ .rodata.__FUNCTION__.13.lto_priv.1
+                0x0601a390        0xb /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a39b        0x1 
+ .rodata.__FUNCTION__.13.lto_priv.2
+                0x0601a39c        0xd /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a3a9        0x3 
+ .rodata.__FUNCTION__.4.lto_priv.0
+                0x0601a3ac       0x16 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a3c2        0x2 
+ .rodata.__FUNCTION__.46
+                0x0601a3c4       0x15 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a3d9        0x3 
+ .rodata.__FUNCTION__.2.lto_priv.1
+                0x0601a3dc       0x1a /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.str1.4
+                0x0601a3f6       0xb5 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a3f6        0x2 
+ .rodata.names.7
+                0x0601a3f8       0x1c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.__jo_vdp2_frame_group_count
-                0x0601a090        0x6 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a096        0x2 
+                0x0601a414        0x6 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a41a        0x2 
  .rodata.__jo_vdp2_frame_group_slot
-                0x0601a098        0x6 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a09e        0x2 
+                0x0601a41c        0x6 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a422        0x2 
  .rodata.registers.32
-                0x0601a0a0       0x20 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601a424       0x20 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.rates.0
-                0x0601a0c0       0x20 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601a444       0x20 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.divisors.1
-                0x0601a0e0        0x8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601a464        0x8 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.__FUNCTION__.14.lto_priv.1
-                0x0601a0e8       0x15 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a0fd        0x3 
+                0x0601a46c       0x15 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a481        0x3 
  .rodata.__FUNCTION__.10.lto_priv.0
-                0x0601a100       0x1f /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a11f        0x1 
+                0x0601a484       0x1f /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a4a3        0x1 
  .rodata.__FUNCTION__.29
-                0x0601a120       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601a4a4       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.__FUNCTION__.38
-                0x0601a134       0x1b /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a14f        0x1 
+                0x0601a4b8       0x1b /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a4d3        0x1 
  .rodata.__jo_3d_no_tiles
-                0x0601a150        0xc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601a4d4        0xc /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.CSWTCH.940
-                0x0601a15c        0xc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601a4e0        0xc /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.corner_v.32
-                0x0601a168       0x10 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601a4ec       0x10 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.corner_u.33
-                0x0601a178       0x10 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.__FUNCTION__.4
-                0x0601a188       0x16 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a19e        0x2 
+                0x0601a4fc       0x10 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.__FUNCTION__.4.lto_priv.1
+                0x0601a50c       0x16 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a522        0x2 
  .rodata.jo_3d_light_clamp
-                0x0601a1a0       0x3f /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a1df        0x1 
+                0x0601a524       0x3f /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a563        0x1 
  .rodata.__jo_3d_pow2_32
-                0x0601a1e0       0x80 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601a564       0x80 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.__FUNCTION__.44
-                0x0601a260       0x11 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a271        0x3 
+                0x0601a5e4       0x11 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a5f5        0x3 
  .rodata.__FUNCTION__.45
-                0x0601a274       0x12 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a286        0x2 
- .rodata.__FUNCTION__.8
-                0x0601a288        0xe /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a296        0x2 
- .rodata.__FUNCTION__.9
-                0x0601a298       0x13 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a2ab        0x1 
- .rodata.__FUNCTION__.10.lto_priv.1
-                0x0601a2ac       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .rodata.__FUNCTION__.5.lto_priv.1
-                0x0601a2c0        0xe /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a2ce        0x2 
+                0x0601a5f8       0x12 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a60a        0x2 
  .rodata.__FUNCTION__.0.lto_priv.0
-                0x0601a2d0       0x12 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a2e2        0x2 
+                0x0601a60c       0x12 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a61e        0x2 
+ .rodata.__FUNCTION__.8
+                0x0601a620        0xe /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a62e        0x2 
+ .rodata.__FUNCTION__.9
+                0x0601a630       0x13 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a643        0x1 
+ .rodata.__FUNCTION__.10.lto_priv.1
+                0x0601a644       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .rodata.__FUNCTION__.5.lto_priv.1
+                0x0601a658        0xe /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a666        0x2 
  .rodata.__FUNCTION__.3.lto_priv.0
-                0x0601a2e4       0x12 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a2f6        0x2 
+                0x0601a668       0x12 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a67a        0x2 
  .rodata.__FUNCTION__.13.lto_priv.0
-                0x0601a2f8        0xf /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601a307        0x1 
+                0x0601a67c        0xf /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601a68b        0x1 
  .rodata.__FUNCTION__.14.lto_priv.0
-                0x0601a308       0x10 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601a68c       0x10 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.__jo_sin_table
-                0x0601a318     0x1004 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601a69c     0x1004 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.block_names
-                0x0601b31c       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b6a0       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .rodata.__FUNCTION__.7.lto_priv.0
-                0x0601b330        0xf /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601b33f        0x1 
+                0x0601b6b4        0xf /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601b6c3        0x1 
  .rodata.__FUNCTION__.11
-                0x0601b340       0x16 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601b356        0x2 
+                0x0601b6c4       0x16 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601b6da        0x2 
  .rodata.__FUNCTION__.5.lto_priv.0
-                0x0601b358       0x1d /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b6dc       0x1d /tmp/ccTefLzZ.ltrans0.ltrans.o
 
-.rela.dyn       0x0601b378        0x0
- .relaJO_START  0x0601b378        0x0 ../../jo_engine/start.o
+.rela.dyn       0x0601b6fc        0x0
+ .relaJO_START  0x0601b6fc        0x0 ../../jo_engine/start.o
  .rela.text.jo_add_memory_zone
-                0x0601b378        0x0 ../../jo_engine/start.o
+                0x0601b6fc        0x0 ../../jo_engine/start.o
  .rela.text.startup.main
-                0x0601b378        0x0 ../../jo_engine/start.o
+                0x0601b6fc        0x0 ../../jo_engine/start.o
 
-.tors           0x0601b380        0x0
-                0x0601b380                        ___jo_init_array_start = .
+.tors           0x0601b700        0x0
+                0x0601b700                        ___jo_init_array_start = .
  *(SORT_BY_INIT_PRIORITY(.init_array.*))
  *(.init_array)
-                0x0601b380                        ___jo_init_array_end = .
-                0x0601b380                        ___ctors = .
+                0x0601b700                        ___jo_init_array_end = .
+                0x0601b700                        ___ctors = .
  *(SORT_BY_NAME(.ctors.*))
  *(.ctors)
-                0x0601b380                        ___ctors_end = .
-                0x0601b380                        ___dtors = .
+                0x0601b700                        ___ctors_end = .
+                0x0601b700                        ___dtors = .
  *(.dtors)
-                0x0601b380                        ___dtors_end = .
+                0x0601b700                        ___dtors_end = .
 
-.data           0x0601b380      0x323
+.data           0x0601b700      0x323
  *(.data)
  *(.data.*)
  .data.__jo_3d_guard_band
-                0x0601b380        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b700        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.__jo_smpc_port_end
-                0x0601b384        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601b386        0x2 
- .data.__jo_b1  0x0601b388        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .data.__jo_b0  0x0601b38c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .data.__jo_a0  0x0601b390        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b704        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601b706        0x2 
+ .data.__jo_b1  0x0601b708        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .data.__jo_b0  0x0601b70c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .data.__jo_a0  0x0601b710        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.__jo_vdp1_near_z
-                0x0601b394        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b714        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.__jo_vdp1_projection_distance
-                0x0601b398        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b718        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.__jo_vdp1_display_level
-                0x0601b39c        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601b39e        0x2 
+                0x0601b71c        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601b71e        0x2 
  .data.cube_vertices
-                0x0601b3a0      0x120 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b720      0x120 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.cur_vertices
-                0x0601b4c0      0x120 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b840      0x120 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.back_color_value
-                0x0601b5e0        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601b5e2        0x2 
+                0x0601b960        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601b962        0x2 
  .data.__jo_vdp1_auto_zlimit
-                0x0601b5e4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b964        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.__jo_core_framerate
-                0x0601b5e8        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b968        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.polygon.24
-                0x0601b5ec       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b96c       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.__jo_sprite_id
-                0x0601b600        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b980        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.__jo_vdp1_frame
-                0x0601b604        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b984        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.__jo_3d_high_speed_shrink
-                0x0601b608        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x0601b608                __jo_3d_high_speed_shrink
+                0x0601b988        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x0601b988                __jo_3d_high_speed_shrink
  .data.__jo_3d_master
-                0x0601b60c       0x70 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b98c       0x70 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.status_msg
-                0x0601b67c       0x20 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .data.cam_z    0x0601b69c        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .data.rot_x    0x0601b69e        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .data.rot_y    0x0601b6a0        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601b9fc       0x20 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .data.cam_z    0x0601ba1c        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .data.rot_x    0x0601ba1e        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .data.rot_y    0x0601ba20        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .data.selected_block
-                0x0601b6a2        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x0601b6a3                        __edata = .
-                0x0601b6a4                        ___jo_low_work_ram_load = ALIGN (__edata, 0x4)
+                0x0601ba22        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x0601ba23                        __edata = .
+                0x0601ba24                        ___jo_low_work_ram_load = ALIGN (__edata, 0x4)
 
 JO_LOW_WORK_RAM
-                0x00200000        0x0 load address 0x0601b6a4
+                0x00200000        0x0 load address 0x0601ba24
                 0x00200000                        ___jo_low_work_ram_start = .
  *(JO_LOW_WORK_RAM)
  *(JO_LOW_WORK_RAM.*)
                 0x00200000                        . = ALIGN (0x4)
                 0x00200000                        ___jo_low_work_ram_end = .
 
-.bss            0x0601b6b0    0x74918
-                0x0601b6b0                        __bstart = .
+.bss            0x0601ba30    0x74938
+                0x0601ba30                        __bstart = .
  *(.bss)
  *(.bss.*)
  .bss.__jo_core_master_exception
-                0x0601b6b0       0x60 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x0601b6b0                __jo_core_master_exception
+                0x0601ba30       0x60 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x0601ba30                __jo_core_master_exception
  .bss.__jo_smpc_intback_buffer
-                0x0601b710      0x200 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.nbg1_map  0x0601b910        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.nbg1_cell
-                0x0601b914        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_vdp2_cells_tail
-                0x0601b918        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_vdp2_rparams_dirty
-                0x0601b91c        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601b91d        0x3 
- .bss.__jo_vdp2_colors_tail
-                0x0601b920        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_vdp2_frame_applied
-                0x0601b924        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.nbg1_swap_vblank
-                0x0601b928        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_vdp2_hidden_fields
-                0x0601b92c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.reported.26
-                0x0601b930        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601b931        0x3 
- .bss.__jo_vdp2_frame_cells
-                0x0601b934        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_3d_mipmap_pool_used
-                0x0601b938       0x7d /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601b9b5        0x3 
- .bss.__jo_3d_tile_pool_used
-                0x0601b9b8       0x7d /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601ba35        0x3 
- .bss.__jo_3d_light_direction
-                0x0601ba38        0xc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_b1_segments
-                0x0601ba44       0xc0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_b0_segments
-                0x0601bb04       0x60 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_a0_segments
-                0x0601bb64       0x60 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.nbg1_shown_page
-                0x0601bbc4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.nbg1_pages
-                0x0601bbc8        0x8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_vdp2_nbg1_bitmap_reserved
-                0x0601bbd0        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601bbd1        0x3 
- .bss.__jo_vdp2_screens
-                0x0601bbd4       0xdc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_vdp1_next_table
-                0x0601bcb0        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_core_started
-                0x0601bcb4        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0601bcb5        0x3 
- .bss.global_memory.17
-                0x0601bcb8    0x60000 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.ok.15     0x0607bcb8        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.done.16   0x0607bcb9        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.cx.3      0x0607bcba        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.cz.4      0x0607bcbb        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.cy.5      0x0607bcbc        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607bcbd        0x3 
- .bss.__jo_core_reset_keys_frames
-                0x0607bcc0        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_core_cd_tray_reported
-                0x0607bcc4        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_core_cd_disc_seen
-                0x0607bcc5        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.shown.3   0x0607bcc6        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607bcc7        0x1 
- .bss.__jo_core_null_access
-                0x0607bcc8        0xc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x0607bcc8                __jo_core_null_access
- .bss.__jo_cd_take_vblank
-                0x0607bcd4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_fs_background_jobs
-                0x0607bcd8       0x1c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_slave_last_idle_ticks
-                0x0607bcf4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_slave_callbacks_removed_count
-                0x0607bcf8        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_slave_callbacks_removed
-                0x0607bcfc       0x20 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__callbacks
-                0x0607bd1c       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_fs_background_job_count
-                0x0607bd30        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_slave_callbacks_running
-                0x0607bd34        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607bd35        0x1 
- .bss.__jo_vdp2_tvmd
-                0x0607bd36        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.shown.8   0x0607bd38        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_vdp2_dirty
-                0x0607bd3c       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.back_color
-                0x0607bd50        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_memory_zone_index
-                0x0607bd54        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.memory_zones
-                0x0607bd58      0x360 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_sprite_addr
-                0x0607c0b8        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_vdp2_printf_palette
-                0x0607c0bc        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607c0be        0x2 
- .bss.__jo_vdp2_displayed_screens
-                0x0607c0c0        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.screen_flags
-                0x0607c0c4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_vdp2_nbg1_bitmap
-                0x0607c0c8        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601ba90      0x200 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.reported.15
-                0x0607c0cc        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_core_frame_open
-                0x0607c0cd        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0601bc90        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601bc91        0x3 
+ .bss.__jo_vdp2_cells_tail
+                0x0601bc94        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_rparams_dirty
+                0x0601bc98        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601bc99        0x3 
+ .bss.__jo_vdp2_colors_tail
+                0x0601bc9c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_frame_applied
+                0x0601bca0        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.nbg1_swap_vblank
+                0x0601bca4        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_hidden_fields
+                0x0601bca8        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.reported.26
+                0x0601bcac        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601bcad        0x3 
+ .bss.__jo_vdp2_frame_cells
+                0x0601bcb0        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_3d_mipmap_pool_used
+                0x0601bcb4       0x7d /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601bd31        0x3 
+ .bss.__jo_3d_tile_pool_used
+                0x0601bd34       0x7d /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601bdb1        0x3 
+ .bss.__jo_3d_light_direction
+                0x0601bdb4        0xc /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_b1_segments
+                0x0601bdc0       0xc0 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_b0_segments
+                0x0601be80       0x60 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_a0_segments
+                0x0601bee0       0x60 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_nbg1_swapping
-                0x0607c0ce        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607c0cf        0x1 
+                0x0601bf40        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_nbg1_bitmap_reserved
+                0x0601bf41        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601bf42        0x2 
+ .bss.screen_flags
+                0x0601bf44        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_displayed_screens
+                0x0601bf48        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp1_next_table
+                0x0601bf4c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_core_started
+                0x0601bf50        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0601bf51        0x3 
+ .bss.global_memory.17
+                0x0601bf54    0x60000 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.ok.15     0x0607bf54        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.done.16   0x0607bf55        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_nbg1_native
+                0x0607bf56        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607bf57        0x1 
+ .bss.nbg1_shown_page
+                0x0607bf58        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.nbg1_pages
+                0x0607bf5c        0x8 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_screens
+                0x0607bf64       0xdc /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_nbg1_bitmap_registers
+                0x0607c040        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607c041        0x3 
+ .bss.rbg0_map_b
+                0x0607c044        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.rbg0_map_a_border
+                0x0607c048        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.rbg0_map_a
+                0x0607c04c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.rbg0_cell_a
+                0x0607c050        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.rbg0_cell_b
+                0x0607c054        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.nbg1_map  0x0607c058        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.nbg1_cell
+                0x0607c05c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.cx.3      0x0607c060        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.cz.4      0x0607c061        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.cy.5      0x0607c062        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607c063        0x1 
+ .bss.__jo_core_reset_keys_frames
+                0x0607c064        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_core_cd_tray_reported
+                0x0607c068        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_core_cd_disc_seen
+                0x0607c069        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.shown.3   0x0607c06a        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607c06b        0x1 
+ .bss.__jo_core_null_access
+                0x0607c06c        0xc /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x0607c06c                __jo_core_null_access
+ .bss.__jo_cd_take_vblank
+                0x0607c078        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_fs_background_jobs
+                0x0607c07c       0x1c /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_slave_last_idle_ticks
+                0x0607c098        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_slave_callbacks_removed_count
+                0x0607c09c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_slave_callbacks_removed
+                0x0607c0a0       0x20 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__callbacks
+                0x0607c0c0       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_fs_background_job_count
+                0x0607c0d4        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_slave_callbacks_running
+                0x0607c0d8        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_core_frame_open
+                0x0607c0d9        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_tvmd
+                0x0607c0da        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.shown.8   0x0607c0dc        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_dirty
+                0x0607c0e0       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.back_color
+                0x0607c0f4        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_memory_zone_index
+                0x0607c0f8        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.memory_zones
+                0x0607c0fc      0x360 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_sprite_addr
+                0x0607c45c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_vdp2_printf_palette
+                0x0607c460        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607c462        0x2 
+ .bss.__jo_vdp2_nbg1_bitmap
+                0x0607c464        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_core_held_error_function
-                0x0607c0d0        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607c468        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_last_error
-                0x0607c0d4       0x40 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607c46c       0x40 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_core_held_error
-                0x0607c114       0x40 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607c4ac       0x40 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_core_held_error_count
-                0x0607c154        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607c4ec        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_cells_head
-                0x0607c158        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607c4f0        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_rparams
-                0x0607c15c      0x100 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607c4f4      0x100 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_shadow
-                0x0607c25c      0x120 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607c5f4      0x120 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_frame_states
-                0x0607c37c      0x640 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607c714      0x640 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_frame_first
-                0x0607c9bc        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd54        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_frame_count
-                0x0607c9c0        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd58        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_frame_text
-                0x0607c9c4        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd5c        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_frame_cram
-                0x0607c9c5        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd5d        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_frame_rparams
-                0x0607c9c6        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607c9c7        0x1 
+                0x0607cd5e        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607cd5f        0x1 
  .bss.__jo_vdp2_frame_dirty
-                0x0607c9c8        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd60        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_erase_lines
-                0x0607c9cc        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd64        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_set_zlimits
-                0x0607c9d0       0x10 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd68       0x10 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_auto_zlimit_hold
-                0x0607c9e0        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd78        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_auto_zlimit_late
-                0x0607c9e4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd7c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_slave_started
-                0x0607c9e8        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607c9e9        0x3 
+                0x0607cd80        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607cd81        0x3 
  .bss.__jo_vdp1_building_tag
-                0x0607c9ec        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd84        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_frames_sent
-                0x0607c9f0        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd88        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_frames_done
-                0x0607c9f4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd8c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_erase_measure_field
-                0x0607c9f8        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd90        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_erase_measure
-                0x0607c9fc        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607c9fd        0x3 
+                0x0607cd94        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607cd95        0x3 
  .bss.__jo_3d_clip_table_base
-                0x0607ca00        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd98        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_3d_displayed_polygon_count
-                0x0607ca04        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd9c        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_3d_vertice_count
-                0x0607ca06        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cd9e        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_frame_field
-                0x0607ca08        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cda0        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_core_late_frames
-                0x0607ca0c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cda4        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_core_tick_rest
-                0x0607ca10        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cda8        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_core_fps_frames
-                0x0607ca14        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cdac        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_core_fps_vblank
-                0x0607ca18        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cdb0        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_core_last_synch_vblank
-                0x0607ca1c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cdb4        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_previous_pressed
-                0x0607ca20       0x3c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cdb8       0x3c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_gun_latch_port
-                0x0607ca5c        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cdf4        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_gun_found
-                0x0607ca5d        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cdf5        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_taken_clear_full
-                0x0607ca5e        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cdf6        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_vblank_erase_on
-                0x0607ca60        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607ca61        0x3 
+                0x0607cdf8        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607cdf9        0x3 
  .bss.__jo_vdp1_taken_clear
-                0x0607ca64        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cdfc        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_pending_clear_full
-                0x0607ca68        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce00        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_pending_clear_top
-                0x0607ca6a        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce02        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_pending_clear
-                0x0607ca6c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce04        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_pending_tag
-                0x0607ca70        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce08        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_taken_tag
-                0x0607ca74        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce0c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_flip_field
-                0x0607ca78        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce10        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_drawing
-                0x0607ca7c        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607ca7d        0x3 
+                0x0607ce14        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607ce15        0x3 
  .bss.__jo_vdp1_pending_table
-                0x0607ca80        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce18        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_shown_field
-                0x0607ca84        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce1c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_shown_tag
-                0x0607ca88        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce20        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_next_shown_tag
-                0x0607ca8c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce24        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_next_shown_field
-                0x0607ca90        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce28        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_vblank_fields
-                0x0607ca94        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce2c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_time_ticks
-                0x0607ca98        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce30        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_time_microseconds
-                0x0607ca9c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce34        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_time_seconds
-                0x0607caa0        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce38        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_time_seconds_fraction
-                0x0607caa4        0x8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce3c        0x8 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_time_previous
-                0x0607caac        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce44        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_intback_gun_ports
-                0x0607caae        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce46        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_gun_ports
-                0x0607caaf        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce47        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_intback_ireg0
-                0x0607cab0        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607cab1        0x3 
+                0x0607ce48        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607ce49        0x3 
  .bss.__jo_smpc_intback_length
-                0x0607cab4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce4c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_intback_frames
-                0x0607cab8        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce50        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_intback_busy
-                0x0607cab9        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607caba        0x2 
+                0x0607ce51        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607ce52        0x2 
  .bss.__vblank_callbacks
-                0x0607cabc       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ce54       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607ce68        0x8 
  .bss.__jo_core_slave_exception
-                0x0607cad0       0x60 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x0607cad0                __jo_core_slave_exception
+                0x0607ce70       0x60 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x0607ce70                __jo_core_slave_exception
  .bss.__slave_callbacks
-                0x0607cb30       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607ced0       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.jo_input_gun_pending
-                0x0607cb44        0xc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cee4        0xc /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_peripherals
-                0x0607cb50      0x2d0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607cef0      0x2d0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.jo_input_reported_edges
-                0x0607ce20       0x30 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d1c0       0x30 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.jo_input_edges
-                0x0607ce50       0x30 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d1f0       0x30 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_slave_queue
-                0x0607ce80       0x40 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d220       0x40 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_slave_idle_ticks
-                0x0607cec0        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d260        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_slave_master_waiting
-                0x0607cec4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d264        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_slave_user_added
-                0x0607cec8        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d268        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_slave_user_done
-                0x0607cecc        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d26c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_slave_queue_head
-                0x0607ced0        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d270        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_slave_queue_tail
-                0x0607ced4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d274        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_slave_give_up
-                0x0607ced8        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d278        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_slave_running
-                0x0607cedc        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d27c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_fs_handles
-                0x0607cee0       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d280       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_fs_stat_files
-                0x0607cef4        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d294        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_fs_data_end_fad
-                0x0607cef8        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d298        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_fs_stat_vblanks
-                0x0607cefc        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d29c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_cd_sector_buffer
-                0x0607cf00      0x800 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607d2a0      0x800 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_fs_stat_bytes
-                0x0607d700        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607daa0        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_core_vblank_count
-                0x0607d704        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607daa4        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_cd_stream_owner
-                0x0607d708        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607d709        0x3 
+                0x0607daa8        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607daa9        0x3 
  .bss.__jo_cd_play_next_fad
-                0x0607d70c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607daac        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_cd_play_end_fad
-                0x0607d710        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607dab0        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_cd_initialized
-                0x0607d714        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607d715        0x3 
+                0x0607dab4        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607dab5        0x3 
  .bss.__jo_3d_tint_frame_first_clock
-                0x0607d718        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607dab8        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_3d_tint_clock
-                0x0607d71c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607dabc        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_windows
-                0x0607d720       0x60 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607dac0       0x60 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_sprite_lut
-                0x0607d780      0xfa0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607db20      0xfa0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_sprite_mean_color
-                0x0607e720      0xfa0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0607eac0      0xfa0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_3d_fewer_parts
-                0x0607f6c0        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0607f6c1        0x3 
+                0x0607fa60        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0607fa61        0x3 
  .bss.__jo_3d_tiles
-                0x0607f6c4     0x1f40 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x0607f6c4                __jo_3d_tiles
+                0x0607fa64     0x1f40 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x0607fa64                __jo_3d_tiles
  .bss.__jo_3d_slave_command_count
-                0x06081604        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060819a4        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_sprite_pic
-                0x06081608     0x3e80 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x060819a8     0x3e80 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.reported.5
-                0x06085488        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x06085489        0x3 
+                0x06085828        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x06085829        0x3 
  .bss.__jo_vdp1_current_window
-                0x0608548c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608582c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp1_depth_bias
-                0x06085490        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06085830        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_sprite_def
-                0x06085494     0x3e80 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x06085494                __jo_sprite_def
+                0x06085834     0x3e80 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x06085834                __jo_sprite_def
  .bss.__jo_3d_texture_flags
-                0x06089314      0x7d0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x06089314                __jo_3d_texture_flags
+                0x060896b4      0x7d0 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x060896b4                __jo_3d_texture_flags
  .bss.__jo_sprite_end_codes
-                0x06089ae4      0x7d0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x06089ae4                __jo_sprite_end_codes
+                0x06089e84      0x7d0 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x06089e84                __jo_sprite_end_codes
  .bss.__jo_3d_clip_tables_used
-                0x0608a2b4        0x8 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608a654        0x8 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_3d_mipmaps
-                0x0608a2bc     0x1f40 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x0608a2bc                __jo_3d_mipmaps
+                0x0608a65c     0x1f40 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x0608a65c                __jo_3d_mipmaps
  .bss.__jo_3d_matrix_overflow
-                0x0608c1fc        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_fs_ready
-                0x0608c200        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0608c201        0x3 
- .bss.__jo_fs_dir_count
-                0x0608c204        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_fs_dir
-                0x0608c208     0x1400 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.__jo_tga_end
-                0x0608d608        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608c59c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_hash_table
-                0x0608d60c     0x1f40 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.found.10  0x0608f54c      0x120 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608c5a0     0x1f40 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_fs_ready
+                0x0608e4e0        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0608e4e1        0x3 
+ .bss.__jo_fs_dir_count
+                0x0608e4e4        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_fs_dir
+                0x0608e4e8     0x1400 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.__jo_tga_end
+                0x0608f8e8        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.found.10  0x0608f8ec      0x120 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_backup_work_space
-                0x0608f66c        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608fa0c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_backup_lib_space
-                0x0608f670        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608fa10        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_backup_initialized
-                0x0608f674        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0608f675        0x3 
+                0x0608fa14        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0608fa15        0x3 
  .bss.cube_quads
-                0x0608f678       0xc0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.cz.0      0x0608f738        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.cy.1      0x0608f739        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.cx.2      0x0608f73a        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0608f73b        0x1 
+                0x0608fa18       0xc0 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.cz.0      0x0608fad8        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.cy.1      0x0608fad9        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.cx.2      0x0608fada        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0608fadb        0x1 
  .bss.__jo_3d_matrix_stack
-                0x0608f73c      0x3c0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608fadc      0x3c0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_3d_matrix_level
-                0x0608fafc        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608fe9c        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.cur_quads
-                0x0608fb00       0xc0 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608fea0       0xc0 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_vdp2_framebuffer_on
-                0x0608fbc0        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- *fill*         0x0608fbc1        0x1 
+                0x0608ff60        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ *fill*         0x0608ff61        0x1 
  .bss.__jo_3d_polygon_count
-                0x0608fbc2        0x2 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.cam       0x0608fbc4       0x1c /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608ff62        0x2 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.cam       0x0608ff64       0x1c /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_sprintf_buf
-                0x0608fbe0       0x40 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608ff80       0x40 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_status
-                0x0608fc20       0x14 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608ffc0       0x14 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_smpc_reset_disable_depth
-                0x0608fc34        0x4 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608ffd4        0x4 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_backup_cntb
-                0x0608fc38        0xc /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608ffd8        0xc /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.__jo_backup_devices
-                0x0608fc44       0x60 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.grid      0x0608fca4      0x200 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.cur_y     0x0608fea4        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.cur_z     0x0608fea5        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
- .bss.cur_x     0x0608fea6        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x0608ffe4       0x60 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.grid      0x06090044      0x200 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.cur_y     0x06090244        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.cur_z     0x06090245        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
+ .bss.cur_x     0x06090246        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.is_paused
-                0x0608fea7        0x1 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06090247        0x1 /tmp/ccTefLzZ.ltrans0.ltrans.o
  .bss.jo_inputs
-                0x0608fea8      0x120 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06090248      0x120 /tmp/ccTefLzZ.ltrans0.ltrans.o
  *(COMMON)
-                0x0608ffc8                        . = ALIGN (0x4)
-                0x0608ffc8                        __bend = .
-                0x0608ffc8                        _end = .
+                0x06090368                        . = ALIGN (0x4)
+                0x06090368                        __bend = .
+                0x06090368                        _end = .
 
-JO_WORK         0x06090000    0x1e690
-                0x06090000                        __jo_work_start = .
+JO_WORK         0x06094000    0x1e690
+                0x06094000                        __jo_work_start = .
  *(JO_WORK_ALIGNED)
  JO_WORK_ALIGNED
-                0x06090000     0x3018 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+                0x06094000     0x3018 /tmp/ccTefLzZ.ltrans0.ltrans.o
  *(SORT_BY_ALIGNMENT(JO_WORK))
- *fill*         0x06093018        0x8 
- JO_WORK        0x06093020    0x1b670 /tmp/ccy2ZwzZ.ltrans0.ltrans.o
-                0x060ae690                        . = ALIGN (0x4)
-                0x060ae690                        __jo_work_end = .
+ *fill*         0x06097018        0x8 
+ JO_WORK        0x06097020    0x1b670 /tmp/ccTefLzZ.ltrans0.ltrans.o
+                0x060b2690                        . = ALIGN (0x4)
+                0x060b2690                        __jo_work_end = .
 
 /DISCARD/
  *(.comment)
@@ -1203,7 +1232,7 @@ JO_WORK         0x06090000    0x1e690
 LOAD ../../jo_engine/start.o
 LOAD ../../jo_engine/link_warnings.o
 LOAD main.o
-LOAD /tmp/ccy2ZwzZ.ltrans0.ltrans.o
+LOAD /tmp/ccTefLzZ.ltrans0.ltrans.o
 LOAD ../../jo_engine/backup.o
 LOAD ../../jo_engine/serial.o
 LOAD ../../jo_engine/vcd_card.o

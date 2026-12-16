@@ -3,10 +3,15 @@ A basic Minecraft Classic style sandbox game for the Sega Saturn, built with Jo 
 Controls:
 
 D-Pad: Move your Cursor on the X or Z axis in Edit mode, or rotate in View mode.
+
 A/B: Move your Cursor in the Y axis in Edit mode, or zoom in/out in View mode.
+
 X: Reset location of your Cursor. (Edit Mode)
+
 Y: Place block. (Edit Mode)
+
 L/R: Swap block (Erase, Cobble, Grass, Brick, Wood) (Edit Mode)
+
 Z/C: Load or Save respectively (Any Mode)
 
 

@@ -10,7 +10,8 @@ L/R: Swap block (Erase, Cobble, Grass, Brick, Wood) (Edit Mode)
 Z/C: Load or Save respectively (Any Mode)
 
 
-Developed by SPEEDS0FT (C) 2026 (Discless after 2028? We could never.)
+Developed by SPEEDS0FT (C) 2026
+
 Thanks to JO Engine for making this possible.
 
 WARNING: While most of the code was either made or planned by me, Generative Artificial Intellegence (AI) was used to assist with the developement of this program. Player discretion is advised. We are sorry for the inconvenience.
